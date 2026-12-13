@@ -316,7 +316,7 @@
   "alwinvandeput/zscv_search_cds_views",
   "abap2UI5-addons/app-basis-tools",
   "abap2UI5-addons/app-sql-console",
-  "abap-util/abap-util",
+  "abap-util/technical-api",
   "abap-util/abap-pdf",
   "abapify/assert",
   "abapify/throw",
