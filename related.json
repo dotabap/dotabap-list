@@ -10,6 +10,8 @@
   "esjewett/ABAPCDSGrammar",
   "fidley/ABAPFavorites",
   "FreHu/abap-snippets",
+  "greltel/abap-mutation-testing",
+  "Nexform/rap-lens",
   "highlightjs/highlightjs-sap-abap",
   "ilyakaznacheev/abap-best-practice",
   "jfilak/sapcli",
