@@ -7,6 +7,8 @@
   "greltel/abap-cloud-utilities",
   "greltel/IDoctor",
   "greltel/salvage",
+  "greltel/abap-test-kit",
+  "Nexform/clean-core-readiness",
   "00500500/abap-archiving-engine",
   "1DSAG/ATC-Best-Practice-Guide",
   "71tech/ODIN",
